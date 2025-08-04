@@ -608,11 +608,11 @@ dependencies = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "crewai", extras = ["tools"], specifier = ">=0.148.0,<1.0.0" }]
+requires-dist = [{ name = "crewai", extras = ["tools"], specifier = ">=0.152.0" }]
 
 [[package]]
 name = "crewai"
-version = "0.150.0"
+version = "0.152.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "appdirs" },
@@ -642,9 +642,9 @@ dependencies = [
     { name = "tomli-w" },
     { name = "uv" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/77/45/354255f6d85285603c068414465e9f85d04298e6ca8a2b2c9df2e6be1bfe/crewai-0.150.0.tar.gz", hash = "sha256:1cc63e1d8956989f681207189a257259aee3a6400e7bb0a0c7d6d5ccc4936581", size = 6321063, upload_time = "2025-07-23T18:03:36.1Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c3/e0/9a1f8f2fd811c854c64680bf4b42b23b610b5a7f92679d90afbe739a528d/crewai-0.152.0.tar.gz", hash = "sha256:fe7ccee499c7769031b4b495b2fa5ed8a5df5d7aaebe3231cc05bd238bc8bf62", size = 6321614, upload_time = "2025-07-30T21:38:20.013Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/86/c0/219e3922e5a9809a4ff4480c13fdbd3d852260a275c72c29da2728d3380c/crewai-0.150.0-py3-none-any.whl", hash = "sha256:ab3a3dbf1bbe3ac7a1494e4ba6112e78feeb73f1785651c59947493eb8026f4c", size = 366345, upload_time = "2025-07-23T18:03:33.956Z" },
+    { url = "https://files.pythonhosted.org/packages/5f/82/a5f0e5444e82b9c4466ad843a43ba0d4803ff60aaab252b9b3bd5f6ef7e1/crewai-0.152.0-py3-none-any.whl", hash = "sha256:42423a43bb8920dfe9efccc0c7cdd76985ada5f658f95aa7d4b9f8dff8efdf7c", size = 366682, upload_time = "2025-07-30T21:38:17.68Z" },
 ]
 
 [package.optional-dependencies]
@@ -654,7 +654,7 @@ tools = [
 
 [[package]]
 name = "crewai-tools"
-version = "0.58.0"
+version = "0.59.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "chromadb" },
@@ -664,6 +664,7 @@ dependencies = [
     { name = "embedchain" },
     { name = "lancedb" },
     { name = "openai" },
+    { name = "portalocker" },
     { name = "pydantic" },
     { name = "pyright" },
     { name = "pytube" },
@@ -671,9 +672,9 @@ dependencies = [
     { name = "stagehand" },
     { name = "tiktoken" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/1f/bf/72c3a0cb5a8be1f635a4e3b07ee2ad81a6d427e63b7748c2727a33ade0d4/crewai_tools-0.58.0.tar.gz", hash = "sha256:ea82d5df8611ae22a8291934c4cd0b7ed5b77eca475f81014f018b7eca4d3350", size = 1026853, upload_time = "2025-07-23T17:45:53.228Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/10/cd/af005e7dca5a35ed6000db2d1594acad890997b92172d8af2c1d9a83784e/crewai_tools-0.59.0.tar.gz", hash = "sha256:030e4b65446f4c6eccdcba5380bbdc90896de74589cb1bdb3cabc2c22c83f326", size = 1032093, upload_time = "2025-07-30T21:15:54.182Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/34/bd/1de36fbf8fb717817d3bf72a94da38e27af6cc5b888d7c1203a3f0b0cc2f/crewai_tools-0.58.0-py3-none-any.whl", hash = "sha256:151688bf0fa8c90e27dcdbaa8619f3dee2a14e97f1b420a38187b12d88305175", size = 650113, upload_time = "2025-07-23T17:45:51.056Z" },
+    { url = "https://files.pythonhosted.org/packages/7e/b2/6b11d770fda6df99ddc49bdb26d3cb0b5efd026ff395a72ca5eeb704c335/crewai_tools-0.59.0-py3-none-any.whl", hash = "sha256:816297934eb352368ff0869a0eb11dd9febb4c40b6d0eda8e6eba8f3e426f446", size = 657025, upload_time = "2025-07-30T21:15:52.531Z" },
 ]
 
 [[package]]
