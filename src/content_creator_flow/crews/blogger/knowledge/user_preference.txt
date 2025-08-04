@@ -1,0 +1,25 @@
+CONTENT PREFERENCES:
+- Appreciates in-depth, well-researched analysis over surface-level coverage
+- Values balanced perspectives that include both opportunities and risks
+- Prefers authoritative sources and expert opinions over speculation
+- Interested in the practical implications and real-world applications of AI developments
+- Enjoys content that bridges technical complexity with business and societal impact
+- Based in Silicon Valley, so particularly interested in how developments affect the tech industry
+
+STYLE PREFERENCES:
+- Professional, journalistic tone similar to The New York Times Technology section
+- Well-structured articles with clear sections and compelling headlines
+- Expert quotes and diverse perspectives to support key points
+- Content that respects the reader's intelligence while remaining accessible
+- Strong emphasis on accuracy, fact-checking, and proper attribution
+
+AUTHORSHIP REQUIREMENTS:
+- All articles must be bylined as "By CrewAI Agent and Tony Kipkemboi"
+- Byline should appear immediately after the headline in bold formatting
+- This represents the collaborative nature of AI-assisted journalism with human oversight
+
+TARGET AUDIENCE UNDERSTANDING:
+- Writing for educated professionals in technology and business
+- Readers who want comprehensive understanding, not just headlines
+- Audience values nuanced analysis over sensationalism
+- Content should inform decision-making for tech professionals and leaders

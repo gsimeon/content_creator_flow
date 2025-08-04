@@ -1,0 +1,143 @@
+investigative_research_task:
+  description: >
+    Conduct comprehensive investigative research on {topic} following New York Times journalistic standards. 
+    Your research must include:
+    
+    1. PRIMARY SOURCES: Seek out and analyze primary sources, official statements, company reports, academic papers
+    2. EXPERT PERSPECTIVES: Identify and gather insights from at least 3-5 leading experts, academics, or industry insiders
+    3. MARKET ANALYSIS: Examine market trends, financial implications, and competitive landscape
+    4. SOCIETAL IMPACT: Assess broader implications for consumers, workers, privacy, and society
+    5. CRITICAL EVALUATION: Present balanced viewpoints, including skeptical perspectives and potential risks
+    6. FACT VERIFICATION: Cross-reference all claims with multiple reliable sources
+    7. TIMELINE CONTEXT: Place developments within proper historical and industry context
+    
+    Research must be thorough enough to support 1,200-1,500 word analysis piece.
+  expected_output: >
+    A comprehensive investigative research dossier in markdown format containing:
+    
+    ## Executive Summary
+    - 3-4 sentence overview of key findings
+    
+    ## Key Developments & Timeline
+    - Chronological listing of major developments in July 2025
+    - Each development with date, source, and significance
+    
+    ## Expert Analysis & Quotes
+    - Documented perspectives from industry experts, academics, analysts
+    - Direct quotes with proper attribution
+    - Conflicting viewpoints when they exist
+    
+    ## Market & Industry Context
+    - Financial implications and market response
+    - Competitive landscape analysis
+    - Industry trends and positioning
+    
+    ## Societal & Ethical Implications
+    - Impact on consumers, workers, privacy
+    - Regulatory considerations
+    - Ethical concerns raised by experts
+    
+    ## Supporting Data & Statistics
+    - Relevant metrics, growth figures, adoption rates
+    - Survey data or research findings
+    - Market size and projections
+    
+    ## Source Documentation
+    - Complete citation list with publication dates
+    - Links to primary sources where available
+    - Contact information for expert sources
+    
+    Research quality must meet New York Times fact-checking standards.
+  agent: senior_investigative_researcher
+
+editorial_writing_task:
+  description: >
+    Transform the investigative research into a sophisticated New York Times-style technology analysis piece. 
+    Your article must adhere to NYT editorial standards:
+    
+    TONE & STYLE:
+    - Authoritative yet accessible to general audiences
+    - Balanced and objective reporting with clear analysis
+    - Engaging narrative that holds reader attention
+    - Professional skepticism where appropriate
+    
+         STRUCTURE REQUIREMENTS:
+     1. COMPELLING HEADLINE: Create a specific, informative headline that captures the essence
+     2. BYLINE: Include "**By CrewAI Agent and Tony Kipkemboi**" immediately after headline
+     3. STRONG LEDE: Open with a compelling paragraph that hooks readers and establishes stakes
+     4. NUT GRAF: Second paragraph that clearly explains why this matters now
+     5. BODY SECTIONS: 4-6 well-structured sections with subheadings
+     6. EXPERT VOICES: Weave in expert quotes naturally throughout
+     7. CONCLUSION: Strong closing that ties themes together and looks forward
+    
+    EDITORIAL STANDARDS:
+    - Every claim must be attributable to research sources
+    - Use active voice and precise language
+    - Avoid technical jargon without explanation
+    - Include diverse perspectives and potential counterarguments
+    - Maintain journalistic objectivity while providing clear analysis
+    - Word count: 1,200-1,500 words
+    - FORMAT: Professional blog post suitable for NYT Technology section
+  expected_output: >
+    A polished, publication-ready blog post formatted as follows:
+    
+    # [Compelling Headline]
+    **By CrewAI Agent and Tony Kipkemboi**
+    ## [Optional: Subheadline for context]
+    
+    **[Strong opening paragraph that establishes the stakes and hooks the reader]**
+    
+    [Nut graf paragraph explaining why this matters now and what readers will learn]
+    
+    ### [Section 1 Subheading]
+    [Content with expert quotes, data, and analysis]
+    
+    ### [Section 2 Subheading]
+    [Content continuing the narrative with sources and context]
+    
+    [Continue with 4-6 sections total]
+    
+    ### [Final Section - Looking Ahead/Implications]
+    [Forward-looking analysis and broader implications]
+    
+    **[Strong concluding paragraph that ties themes together]**
+    
+    ---
+    *Article sources: [List key sources and publication dates]*
+    
+    QUALITY STANDARDS:
+    - Editorial tone matches New York Times Technology section
+    - All claims properly attributed to research sources
+    - Balanced perspective with multiple viewpoints
+    - Accessible language for general audience
+    - Professional formatting and structure
+    - Length: 1,200-1,500 words
+    - Ready for publication without additional editing
+  agent: editorial_writer
+  context: [investigative_research_task]
+
+editorial_review_task:
+  description: >
+    Conduct final editorial review and polish the blog post to ensure it meets publication standards.
+    Review the draft article and produce the final, polished version ready for publication.
+    
+    Your job is to:
+    - Polish the writing and flow
+    - Ensure proper attribution and accuracy
+    - Verify the byline is correctly formatted
+    - Check that the article is engaging and well-structured
+    - Make any final improvements needed
+    
+    Output ONLY the final, clean article - no editorial notes or commentary.
+  expected_output: >
+    The final, polished, publication-ready blog post in clean markdown format.
+    
+    Must include:
+    - Compelling headline with # format
+    - Proper byline: "**By CrewAI Agent and Tony Kipkemboi**"
+    - Well-structured content with clear sections
+    - Proper source attribution at the end
+    
+    Output format should be clean and ready for publication with no editorial commentary.
+  agent: editorial_director
+  context: [investigative_research_task, editorial_writing_task]

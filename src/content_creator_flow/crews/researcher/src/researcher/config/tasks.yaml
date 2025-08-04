@@ -1,0 +1,27 @@
+research_task:
+  description: >
+    Conduct a thorough research about {topic} in July 2025.
+    Make sure you find any interesting and relevant information.
+  expected_output: >
+    A detailed report of the most relevant information about {topic} in July 2025. 
+    The report should be in markdown format.
+  agent: researcher
+
+report_generation_task:
+  description: >
+    Generate a detailed executive summary report based on the research findings.
+  expected_output: >
+    A detailed executive summary report of the most relevant information about {topic} in July 2025. 
+    The report should be in markdown format.
+    The report should be 1-2 pages long.
+    The report should be in a clear and concise manner. 
+    The report should be in a format that is easy to understand and use.
+    The report should be in a format that is easy to share and use.
+    The report should be in the following format:
+      - title
+      - summary
+      - key insights
+      - conclusion
+      - sources
+  agent: report_generator
+  context: [research_task]

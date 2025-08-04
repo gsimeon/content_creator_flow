@@ -1,0 +1,29 @@
+research_task:
+  description: >
+    Perform a deep dive research using the latest news and articles on {topic} in July 2025 and create a detailed report.
+  expected_output: >
+    A detailed report of the most relevant information about {topic} in July 2025. 
+    This report will be used to create a LinkedIn post.
+    The report should be in markdown format.
+    The report should be 1-2 pages long.
+    The report should be in a clear and concise manner. 
+    The report should be in a format that is easy to understand and use.
+    The report should be in a format that is easy to share and use.
+  agent: researcher
+
+linkedin_post_writer_task:
+  description: >
+    Create a LinkedIn post based on the research findings.
+  expected_output: >
+    A LinkedIn post based on the research findings.
+    The post should be in markdown format.
+    The post should be 3-4 paragraphs long.
+    The post should be in a clear and concise manner. 
+    The post should be in a format that is easy to understand and use.
+    The post should be in the following format:
+      - hook
+      - insights (don't burry the lede, make it clear and concise)
+      - my take on the topic; agree or disagree and why (1-2 sentences)
+      - close with a call to action or thought provoking question
+  agent: linkedin_post_writer
+  context: [research_task]
